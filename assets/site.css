@@ -170,6 +170,21 @@ section { scroll-margin-top: 72px; }
 .feat.spot .btn-play:hover { background: #ffbb75; }
 .feat.spot .btn-ghost { background: transparent; color: #f3ece4; border-color: #4a3f36; }
 .feat.spot .btn-ghost:hover { border-color: #9a8270; }
+/* wide featured card (Toy March): night navy, brass and enamel green, as in the game */
+.feat.wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); background: #0d121a; color: #fbf1dc; border-color: #3a4a60; }
+.feat.wide .art { aspect-ratio: auto; min-height: 100%; }
+.feat.wide .art img { position: absolute; inset: 0; }
+.feat.wide .art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 55%, #0d121a 100%); }
+.feat.wide .body { padding: 30px 32px 30px 24px; justify-content: center; }
+.feat.wide h3 { font-size: 26px; }
+.feat.wide .desc { color: #d8ccb2; }
+.feat.wide .kicker { color: #f3d27a; }
+.feat.wide .id img { box-shadow: 0 0 0 1.5px #d9a441; }
+.feat.wide .btn-play { background: #4e9a3f; color: #fbf1dc; }
+.feat.wide .btn-play:hover { background: #5dae4c; }
+.feat.wide .btn-ghost { background: transparent; color: #fbf1dc; border-color: #3a4a60; }
+.feat.wide .btn-ghost:hover { border-color: #d9a441; }
+.btn-soon { border: 1px dashed #d9a441; color: #f3d27a; background: rgba(217, 164, 65, .08); cursor: default; }
 
 /* ---------- filters ---------- */
 .filters { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 24px; }
@@ -231,6 +246,11 @@ section { scroll-margin-top: 72px; }
   .feat.spot .art::after { background: linear-gradient(180deg, transparent 60%, #0e0c0b 100%); }
   .feat.spot .body { padding: 22px; }
   .feat.spot h3 { font-size: 24px; }
+  .feat.wide { grid-template-columns: 1fr; }
+  .feat.wide .art { aspect-ratio: 1024 / 500; min-height: 0; }
+  .feat.wide .art::after { background: linear-gradient(180deg, transparent 60%, #0d121a 100%); }
+  .feat.wide .body { padding: 22px; }
+  .feat.wide h3 { font-size: 22px; }
   .foot .cols { grid-template-columns: 1fr 1fr; }
   .foot .cols > :first-child { grid-column: 1 / -1; }
 }
