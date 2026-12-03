@@ -1,6 +1,8 @@
 // Ixvil Games landing: genre chips + search over the game grid, remembers the chosen language.
 (function () {
   "use strict";
+  // iPhone / iPad: show the App Store button first where a game has one
+  try { if (/iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) document.documentElement.classList.add("is-ios"); } catch (e) {}
   document.querySelectorAll("[data-setlang]").forEach(function (a) {
     a.addEventListener("click", function () {
       try { localStorage.setItem("ixvil-lang", a.getAttribute("data-setlang")); } catch (e) {}

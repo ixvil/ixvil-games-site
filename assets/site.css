@@ -275,3 +275,12 @@ section { scroll-margin-top: 72px; }
   .mosaic { max-width: 270px; }
   .brand span { font-size: 16px; }
 }
+
+/* App Store button (games live on iOS) */
+.btn-app { background: var(--surface); color: var(--text); border-color: var(--line); }
+.btn-app:hover { border-color: color-mix(in srgb, var(--text) 35%, var(--line)); }
+.btn-app svg { width: 16px; height: 16px; flex: none; }
+.feat.spot .btn-app { background: transparent; color: #f3ece4; border-color: #4a3f36; }
+.card .stores { display: flex; flex-direction: column; gap: 8px; }
+.card .stores .btn { width: 100%; }
+html.is-ios .feat .actions .btn-app, html.is-ios .card .stores .btn-app { order: -1; }
